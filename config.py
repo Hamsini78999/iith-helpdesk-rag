@@ -1,7 +1,7 @@
 import os
 
 DATA_DIR = "data"            # put the IITH PDFs here
-DB_DIR = "chroma_db"         # vector database is saved here
+DB_DIR = "chroma_db/chroma_db"   # vector database is saved here
 COLLECTION = "iith_helpdesk"
 
 # Free, small embedding model (runs on CPU, no API key needed)

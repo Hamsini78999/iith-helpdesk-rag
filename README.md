@@ -4,7 +4,7 @@ A GenAI chatbot that answers questions about IIT Hyderabad academic and placemen
 Retrieval-Augmented Generation (LangChain + ChromaDB + an LLM). Every answer cites its source page,
 and if the documents don't contain the answer it says **"not found" instead of guessing**.
 
-**Live demo:** <add Streamlit link>
+**Live demo:** https://iith-rag-chatbot-hamsini.streamlit.app
 
 ## Results
 Tested on **FILL** real student questions (FILL in-scope + FILL out-of-scope) → **FILL% correct**

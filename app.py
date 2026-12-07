@@ -15,11 +15,15 @@ except Exception:
 import config  # noqa: E402
 from rag import answer  # noqa: E402  (import after the key is set)
 
-# First run on Streamlit Cloud: build the vector DB from data/*.pdf if it isn't there
-if not os.path.exists(config.DB_DIR):
-    with st.spinner("Building the document index (first run only)..."):
+# Build the vector DB only if it's missing, and only once even if several people open the app
+@st.cache_resource(show_spinner="Building the document index (first run only)...")
+def build_index_once():
+    if not os.path.exists(config.DB_DIR):
         import ingest
         ingest.main()
+    return True
+
+build_index_once()
 
 st.title("🎓 IITH Student Helpdesk Chatbot")
 st.caption("Answers questions on IIT Hyderabad academic & placement rules using RAG "

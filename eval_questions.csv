@@ -1,6 +1,29 @@
 question,expected_keywords
-What is the minimum attendance required to sit for the end-semester exam?,REPLACE_WITH_REAL_KEYWORD
-How many credits do I need to graduate with a B.Tech?,REPLACE_WITH_REAL_KEYWORD
-What happens if I get an F grade in a core course?,REPLACE_WITH_REAL_KEYWORD
+Is there a minimum attendance requirement to pass a course?,10
+How many credits are required to graduate with a BTech degree?,125
+What is the maximum time allowed to complete a BTech degree?,six
+How many extra credits do I need to earn a minor?,12
+How many extra credits are needed for an honors degree?,12
+By when must I register for a minor?,5th
+How many additional credits are needed for a double major?,24
+What minimum CGPA is needed to convert from BTech to BTech+MTech dual degree for general category students?,8.0
+What CGPA do I need to register for additional courses beyond the normal course load?,7.0
+What are the letter grades and their grade points at IITH?,A+;10
+What happens if I get an F grade in a core course?,repeat
+Until when can I drop a 3-credit course?,two weeks
+Until when can I add a course after it starts?,one week
+In which semester can I do a semester-long internship?,7th
+Within how much time must an incomplete (I) grade be completed?,two months
+What is the maximum medical leave allowed during a semester?,third
+How many teaching days must I miss to apply for semester withdrawal?,20
+How many credits do I need to exit with a diploma?,64
+What is the one student one offer policy?,placed
+"If I get a PPO above 20 LPA, what extra option do I get?",dream
+"If my PPO is 20 LPA or less, how many companies can I still register for?",5
+Can I withdraw from a company process after registering for it?,FIC
+Can I contact the company HR team directly?,POC
+What is the mess menu on Monday?,
 Who is the captain of the Indian cricket team?,
-What is the hostel mess menu for Monday?,
+Where can I get the best biryani in Hyderabad?,
+What will the weather be in Hyderabad tomorrow?,
+What is the hostel Wi-Fi password?,

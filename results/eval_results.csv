@@ -1,0 +1,46 @@
+question,expected_keywords,answer,found,sources,correct
+Is there a minimum attendance requirement to pass a course?,10,- No minimum attendance percentage is mandated for passing a course.,True,Academic_Handbook.pdf p20; Academic_Handbook.pdf p22; Academic_Handbook.pdf p45; placement_guidelines.pdf p2,True
+How many credits are required to graduate with a BTech degree?,125,- A BTech graduate must earn **125–130 credits** (the exact number varies within that range for each branch).,True,Academic_Handbook.pdf p29; Academic_Handbook.pdf p30,True
+What is the maximum time allowed to complete a BTech degree?,six,- Six years is the maximum permissible time to complete a BTech degree.,True,Academic_Handbook.pdf p30; Academic_Handbook.pdf p32; Academic_Handbook.pdf p21,True
+How many extra credits do I need to earn a minor?,12,- 12 extra credits are required to earn a minor.,True,Academic_Handbook.pdf p31; Academic_Handbook.pdf p32,True
+How many extra credits are needed for an honors degree?,12,"- 12 extra credits in the major department  
+- 6 of those credits must be from project courses",True,Academic_Handbook.pdf p31; Academic_Handbook.pdf p3,True
+By when must I register for a minor?,5th,- Minor registration must be completed **before the Add period of the 5th semester (1‑2 segment)**.,True,Academic_Handbook.pdf p19; Academic_Handbook.pdf p31; Academic_Handbook.pdf p18; placement_guidelines.pdf p2,True
+How many additional credits are needed for a double major?,24,- 24 additional credits are required for a double major.,True,Academic_Handbook.pdf p32; Academic_Handbook.pdf p30; Academic_Handbook.pdf p3,True
+What minimum CGPA is needed to convert from BTech to BTech+MTech dual degree for general category students?,8.0,- Minimum CGPA required: **8.0** for general category students.,True,Academic_Handbook.pdf p33; Academic_Handbook.pdf p32,True
+What CGPA do I need to register for additional courses beyond the normal course load?,7.0,- You must have a CGPA of **7.0 or higher** to register for additional courses beyond the normal semester load.,True,Academic_Handbook.pdf p30; Academic_Handbook.pdf p13; Academic_Handbook.pdf p23,True
+What are the letter grades and their grade points at IITH?,A+;10,"- **A+** – 10 credit points  
+- **A**  – 10 credit points  
+- **A-** – 9 credit points  
+- **B**  – 8 credit points  
+- **B-** – 7 credit points  
+- **C**  – 6 credit points  
+- **C-** – 5 credit points  
+- **D**  – 4 credit points  
+- **F**  – 0 credit points (fail)",True,Academic_Handbook.pdf p23; Academic_Handbook.pdf p22,True
+What happens if I get an F grade in a core course?,repeat,"- You will receive no credit for the course.  
+- The core course must be repeated in a later semester (whenever it is offered).  
+- No supplementary exam is available unless it is a medical case.",True,Academic_Handbook.pdf p23; Academic_Handbook.pdf p29; Academic_Handbook.pdf p13,True
+Until when can I drop a 3-credit course?,two weeks,- You can drop a 3‑credit course within **two weeks** from the course’s start date.,True,Academic_Handbook.pdf p19; Academic_Handbook.pdf p31; Academic_Handbook.pdf p20,True
+Until when can I add a course after it starts?,one week,- You can add a course up to **one week after its start date**.,True,Academic_Handbook.pdf p19; Academic_Handbook.pdf p22,True
+In which semester can I do a semester-long internship?,7th,"- 6th semester  
+- 7th semester",True,Academic_Handbook.pdf p34; Academic_Handbook.pdf p21,True
+Within how much time must an incomplete (I) grade be completed?,two months,- Incomplete (I) grades must be completed **within two months** from the deadline of grade submission.,True,Academic_Handbook.pdf p23; Academic_Handbook.pdf p21; Academic_Handbook.pdf p29; Academic_Handbook.pdf p44,True
+What is the maximum medical leave allowed during a semester?,third,- Maximum medical leave: **one‑third of the semester’s duration** (or a shorter continuous period).,True,Academic_Handbook.pdf p20; Academic_Handbook.pdf p21,True
+How many teaching days must I miss to apply for semester withdrawal?,20,- You must miss **at least 20 teaching days** to apply for semester withdrawal.,True,Academic_Handbook.pdf p21,True
+How many credits do I need to exit with a diploma?,64,- 64 credits (equivalent to 2 years of a BTech program).,True,Academic_Handbook.pdf p52; Academic_Handbook.pdf p34; Academic_Handbook.pdf p49; Academic_Handbook.pdf p43,True
+What is the one student one offer policy?,placed,"- **One Student — One Offer**:  
+  - Once a student receives an offer from any company, they are considered placed.  
+  - This status applies regardless of whether the student accepts or rejects the offer.  
+  - The student is automatically barred from attending interviews with other companies.",True,placement_guidelines.pdf p1; Academic_Handbook.pdf p62; Academic_Handbook.pdf p31,True
+"If I get a PPO above 20 LPA, what extra option do I get?",dream,- You may select one company as a **Dream option** after accepting the PPO.,True,placement_guidelines.pdf p1; Academic_Handbook.pdf p31,True
+"If my PPO is 20 LPA or less, how many companies can I still register for?",5,- You can register for up to **5 companies**.,True,placement_guidelines.pdf p1; Academic_Handbook.pdf p22; Academic_Handbook.pdf p32,True
+Can I withdraw from a company process after registering for it?,FIC,"- Yes, but only if you have a valid reason and obtain prior approval from the FIC.  
+- Withdrawals without such approval are not encouraged by OCS.",True,placement_guidelines.pdf p2; Academic_Handbook.pdf p70; Academic_Handbook.pdf p65,True
+Can I contact the company HR team directly?,POC,"- No, you cannot contact the company HR team directly.  
+- First reach out to your assigned POC; if they cannot help, then escalated to the managers.",True,placement_guidelines.pdf p2; placement_guidelines.pdf p1; Academic_Handbook.pdf p54,True
+What is the mess menu on Monday?,,"Sorry, I could not find this in the IITH documents I have. Please check with the Academic Office / OCS.",False,,True
+Who is the captain of the Indian cricket team?,,"Sorry, I could not find this in the IITH documents I have. Please check with the Academic Office / OCS.",False,,True
+Where can I get the best biryani in Hyderabad?,,"Sorry, I could not find this in the IITH documents I have. Please check with the Academic Office / OCS.",False,,True
+What will the weather be in Hyderabad tomorrow?,,"Sorry, I could not find this in the IITH documents I have. Please check with the Academic Office / OCS.",False,,True
+What is the hostel Wi-Fi password?,,"Sorry, I could not find this in the IITH documents I have. Please check with the Academic Office / OCS.",False,,True
